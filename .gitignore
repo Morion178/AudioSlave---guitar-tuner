@@ -1,0 +1,9 @@
+.vs/
+Builds/
+x64/
+Debug/
+Release/
+*.ipch
+*.iobj
+*.lib
+*.db
